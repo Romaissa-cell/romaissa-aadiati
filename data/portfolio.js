@@ -36,8 +36,8 @@ window.PORTFOLIO_DATA = {
     },
     "siteUrl": "https://romaissa-aadiati.github.io/",
     "defaultLanguage": "fr",
-    "updatedAt": "2026-12-11T19:33:25.840Z",
-    "lastExport": "2026-12-12T20:56:01.586Z",
+    "updatedAt": "2026-12-14T14:11:23.367Z",
+    "lastExport": "2026-12-14T15:20:34.641Z",
     "kitVersion": "1.5.0"
   },
   "profile": {
